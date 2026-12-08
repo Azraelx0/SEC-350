@@ -16,4 +16,5 @@
 
 ### Testing ModSecurity
   - we will create a php webshell
-  - <?php echo exec($_GET[‘cmd’]); ?>
+
+`<?php echo exec($_GET[‘cmd’]); ?>`
