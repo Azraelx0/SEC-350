@@ -3,9 +3,9 @@ Reflection
 Overall this lab was fairly straight forward. As long as I remember to start the machines that my others need to function *cough* dhcp *cough* jump.
 Other than that everything went well it was only like a couple of new firewall rules.
 
-will add technical writeup later
-
 # edge01 config
+
+```
 set firewall ipv4 name DMZ-to-LAN rule 10 destination address '172.16.200.10'
 set firewall ipv4 name DMZ-to-LAN rule 10 destination port '1514-1515'
 set firewall ipv4 name DMZ-to-LAN rule 20 destination address '172.16.200.11'
@@ -138,3 +138,4 @@ set nat source rule 10 translation address 'masquerade'
 set nat source rule 20 description 'NAT FROM DMZ to WAN'
 set nat source rule 20 outbound-interface name 'eth0'
 set nat source rule 20 source address '172.16.50.0/29'
+```
