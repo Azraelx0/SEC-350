@@ -2,6 +2,7 @@
 ### Will include firewall configs, practice web server setup, and passwordless setup
 
 ### fw01 config
+```
 set firewall ipv4 name DMZ-to-LAN default-action 'drop'
 set firewall ipv4 name DMZ-to-LAN default-log
 set firewall ipv4 name DMZ-to-LAN rule 1 action 'accept'
@@ -106,6 +107,7 @@ set service dns forwarding system
 set service ssh listen-address '172.16.150.2'
 set service ssh port '22'
 set system host-name 'fw01-azrael'
+```
 
 ### Nginx web server on jump
 - First temp rule to allow internet access
