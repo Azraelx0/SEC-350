@@ -6,7 +6,6 @@
 - wks01 can browse web01
 - wks01 can browse wazuh 
 - web01 can ping wazuh
-# NOTE FOR SOME REASON CANNOT BROWSE TO WAZUH DASH FROM WKS01, KEEP IN MIND IN CASE OF TROUBLESHOOTING
 
 ## Task 1: Configuring fw01
 - Create and link firewall zones to interfaces (eth0, eth1, eth2)
