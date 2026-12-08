@@ -1,5 +1,6 @@
 #edge01 router/firewall config
 
+```
 set firewall ipv4 name DMZ-to-LAN default-action 'drop'
 set firewall ipv4 name DMZ-to-LAN default-log
 set firewall ipv4 name DMZ-to-LAN rule 1 action 'accept'
@@ -106,3 +107,4 @@ set system name-server '10.0.17.2'
 set system option reboot-on-upgrade-failure '5'
 set system syslog local facility all level 'info'
 set system syslog local facility local7 level 'debug'
+```
