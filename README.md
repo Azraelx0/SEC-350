@@ -4,6 +4,8 @@ Lab writeups and configs from a network security course built around a segmented
 
 Each week's folder has a writeup covering what was built, the commands used, and how it was tested. Full VyOS config exports are included where they were captured.
 
+Note, this repo has very poor writeups compared to SEC335 and NET330 as I only really got into documenting my courses in those two.
+
 **Status:** Course complete.
 
 ## Contents
