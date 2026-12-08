@@ -2,6 +2,7 @@
 ### Will include firewall configs, practice web server setup, and passwordless setup
 
 ### fw01 config
+
 ```
 set firewall ipv4 name DMZ-to-LAN default-action 'drop'
 set firewall ipv4 name DMZ-to-LAN default-log
